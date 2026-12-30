@@ -2772,3 +2772,15 @@ a:focus-visible {
     text-align: left;
 }
 
+
+/* C PROGRAMMING SKILL CARD */
+.skill-c {
+    top: 2%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 4;
+}
+
+.c-icon {
+    color: #7da8ff;
+}
