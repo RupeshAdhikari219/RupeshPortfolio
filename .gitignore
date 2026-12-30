@@ -1,0 +1,9 @@
+# Local development backups
+*.backup*
+*.before-*
+
+# macOS files
+.DS_Store
+
+# Editor files
+.vscode/
