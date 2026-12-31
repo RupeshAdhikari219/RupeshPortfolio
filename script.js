@@ -235,9 +235,9 @@
         const height = container.clientHeight;
 
         camera.aspect = width / height;
-        camera.position.z = width < 600 ? 15.5 : 9;
+        camera.position.z = width < 650 ? 11.5 : 9;
         sculpture.position.x = width < 650 ? 0 : 2.0;
-        sculpture.scale.setScalar(width < 650 ? 0.7 : 1);
+        sculpture.scale.setScalar(width < 650 ? 1.0 : 1);
         youtube.position.x = width < 650 ? 1.4 : 2.0;
         camera.updateProjectionMatrix();
 
@@ -395,4 +395,51 @@
         stage.style.setProperty("--creator-x", "50%");
         stage.style.setProperty("--creator-y", "50%");
     });
+})();
+
+/* ==========================================
+   HERO — TYPING ROLE ANIMATION
+========================================== */
+
+(() => {
+    const roleElement = document.getElementById("typed-role");
+    if (!roleElement) return;
+
+    const roles = [
+        "Developer",
+        "Content Creator",
+        "BCA Student",
+        "Educator"
+    ];
+
+    let roleIndex = 0;
+    let characterIndex = 0;
+    let deleting = false;
+
+    function typeRole() {
+        const currentRole = roles[roleIndex];
+
+        if (deleting) {
+            characterIndex--;
+        } else {
+            characterIndex++;
+        }
+
+        roleElement.textContent = currentRole.substring(0, characterIndex);
+
+        let delay = deleting ? 55 : 100;
+
+        if (!deleting && characterIndex === currentRole.length) {
+            deleting = true;
+            delay = 1400;
+        } else if (deleting && characterIndex === 0) {
+            deleting = false;
+            roleIndex = (roleIndex + 1) % roles.length;
+            delay = 350;
+        }
+
+        setTimeout(typeRole, delay);
+    }
+
+    setTimeout(typeRole, 1400);
 })();
