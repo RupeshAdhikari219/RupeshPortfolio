@@ -2784,3 +2784,152 @@ a:focus-visible {
 .c-icon {
     color: #7da8ff;
 }
+
+/* =================================
+   LOCATION SECTION
+================================= */
+
+.location-section {
+    position: relative;
+    padding-top: 100px;
+    padding-bottom: 110px;
+}
+
+.location-heading {
+    max-width: 700px;
+    margin-bottom: 45px;
+}
+
+.location-eyebrow {
+    display: inline-block;
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.location-heading h2 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.12;
+    margin: 0 0 22px;
+}
+
+.location-heading h2 span {
+    background: linear-gradient(90deg, #668cff, #a855f7);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.location-heading p,
+.location-info p {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.location-card {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 25px;
+    padding: 25px;
+    background: linear-gradient(145deg, #141b32, #0c1020);
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    border-radius: 18px;
+}
+
+.location-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+}
+
+.location-label {
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.location-info h3 {
+    color: white;
+    font-size: 25px;
+    line-height: 1.4;
+    margin: 20px 0 5px;
+}
+
+.location-info p {
+    margin-top: 0;
+}
+
+.location-link {
+    display: inline-block;
+    width: fit-content;
+    margin-top: 25px;
+    color: #8ba8ff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+.location-link:hover {
+    color: white;
+}
+
+.location-map {
+    min-height: 320px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.location-map iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 320px;
+    border: 0;
+}
+
+@media (max-width: 650px) {
+    .location-card {
+        grid-template-columns: 1fr;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .location-info {
+        padding: 15px 10px;
+    }
+
+    .location-map,
+    .location-map iframe {
+        min-height: 260px;
+    }
+}
+
+/* LOCATION MAP WIDTH REFINEMENT */
+.location-map {
+    width: 100%;
+    min-width: 0;
+}
+
+.location-map iframe {
+    width: 100% !important;
+    max-width: 100%;
+    min-height: 300px;
+    display: block;
+}
+
+@media (max-width: 650px) {
+    .location-map {
+        width: 100%;
+    }
+
+    .location-map iframe {
+        width: 100% !important;
+        min-height: 280px;
+    }
+}
