@@ -65,11 +65,12 @@ header {
 }
 
 .logo img {
-    width: 34px;
-    height: 46px;
+    width: 42px;
+    height: 42px;
     object-fit: contain;
-    border-radius: 6px;
-    border: 1px solid rgba(125, 168, 255, 0.45);
+    border-radius: 50%;
+    background: #10182d;
+    border: 2px solid rgba(125, 168, 255, 0.7);
 }
 
 .logo span {
